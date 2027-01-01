@@ -46,7 +46,7 @@ Tandai yang belum pasti dengan `[CEK: ...]` atau `[ISI: ...]`. Selama tanda itu 
 ## Membuat dan menayangkan
 ```
 git pull --ff-only origin main                        # selalu, karena situs bisa diubah dari tempat lain
-python3 _situs/terbit.py --pratinjau /tmp/pratinjau   # buat halaman dan salinan untuk draf
+python3 _situs/terbit.py --pratinjau /home/claude/pratinjau   # buat halaman dan salinan untuk draf
 git status --short                                    # pastikan hanya berkas yang dimaksud yang berubah
 git add -A && git commit -m "Tulisan: judul" && git push origin main
 ```
